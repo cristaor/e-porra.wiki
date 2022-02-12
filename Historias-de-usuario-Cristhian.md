@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) |  Crear Carrera  | Como la casa quiero crear una nueva carrera con un nombre determinado y lista de competidores que incluyan nombre y probabilidad de ganar(valor entre 0 y 1)  para poder registrarle apuestas. | Cristhian Agudelo    | 
+| [HU001](HU001) |  Crear Carrera  | Como la casa quiero crear una nueva carrera con un nombre determinado   para poder adicionar competidores | Cristhian Agudelo    | 
 | [HU002](HU002) |  Editar Carrera  | Como la casa quiero editar una carrera para actualizar o corregir su información y asignar competidores. | Cristhian Agudelo    | 
 | [HU003](HU003) |  Eliminar Carrera  | Como la casa quiero eliminar una carrera para corregir la información, siempre y cuando no tenga apuestas asociadas | Cristhian Agudelo    |
 | [HU004](HU001) |  Abrir Pantalla Principal  | Como la casa quiero quiero ver una pantalla donde encuentre la descripción de “E-porra ” y el listado de las carreras para validar las que están registradas | Cristhian Agudelo    | 
