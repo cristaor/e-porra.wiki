@@ -1,5 +1,5 @@
-###Proyecto E-porra
-######## Integrantes
+## Proyecto E-porra
+### Integrantes
 
 | Nombre               |  Correo                      |
 |----------------------|------------------------------|
