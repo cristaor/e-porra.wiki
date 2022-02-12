@@ -4,12 +4,12 @@
 * [Modelo conceptual unificado](Modelo-conceptual-unificado)
 -----------
 #### Historias de usuario
-* Historias de usuario Daniel
-* Historias de usuario Cristhian
-* Listado de historias de usuario
+* [Historias de usuario Daniel](Historias-de-usuario-Daniel)
+* [Historias de usuario Cristhian](Historias-de-usuario-Cristhian)
+* [Listado de historias de usuario](Historias-de-usuario-unificado)
 -----------
 #### Diseño
-* Diseño UML de la solucion
+* [Diseño UML de la solucion](Diseno-UML)
 ----------
-### Glosario
+### [Glosario](Glosario)
 
