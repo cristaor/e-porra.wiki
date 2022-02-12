@@ -9,7 +9,7 @@
 * [Listado de historias de usuario](Historias-de-usuario-unificado)
 -----------
 #### Diseño
-* [Diseño UML de la solucion](Diseno-UML)
+* [Diseño UML de la solucion](Diseno-UML-de-la-solucion)
 ----------
 ### [Glosario](Glosario)
 
