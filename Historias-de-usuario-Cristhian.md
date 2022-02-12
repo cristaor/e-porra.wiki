@@ -1,4 +1,4 @@
-#### Historias de usuario Cristhian
+#### Listado de Historias de usuario Cristhian
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
@@ -17,3 +17,13 @@
 | [HU013](HU013) |  Eliminar Apuesta  | Como la casa quiero eliminar una apuesta para actualizar o corregir la información | Cristhian Agudelo    |
 | [HU014](HU014) |  Generar Reporte  | Como la casa quiero generar un reporte por carrera terminada que muestre cuánto se debe pagar a cada apostador que apostó al competidor ganador y qué muestre las ganancias o pérdidas que tuve para conocer el balance final de la carrera | Cristhian Agudelo    |
 | [HU015](HU015) |  Adicionar Competidor  | Como la casa quiero poder adicionar un nuevo Competidor con nombre y probabilidad de ganar(valor entre 0 y 1)  a una carrera existente para poder registrarle apuestas | Cristhian Agudelo    |
+
+
+
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Forma         | << Comentario >> | Daniel Huertas      |
+| Completo      | << Comentario >> | Daniel Huertas      |
+| Consistente   | << Comentario >> | Daniel Huertas      |
+| Independiente | << Comentario >> | Daniel Huertas      |
